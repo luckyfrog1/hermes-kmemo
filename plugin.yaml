@@ -1,0 +1,3 @@
+name: kmemo
+version: 0.1.0
+description: "kmemo — a four-layer, proposal-gated memory harness for Hermes Agent: four-layer SQLite memory (meta/user/agent + routes), proposal-queue-only writes (you approve via CLI or web panel), zero source-code changes."

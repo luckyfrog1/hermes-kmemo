@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# kmemo runtime data — never commit your actual memory
+kmemo.db
+kmemo.db-wal
+kmemo.db-shm
+*.db
+serve_daemon.log
+
+# Personal migration / triage artifacts
+_triage_*.json
+triage.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
