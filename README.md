@@ -1,5 +1,7 @@
 # kmemo
 
+[![ci](https://github.com/luckyfrog1/hermes-kmemo/actions/workflows/ci.yml/badge.svg)](https://github.com/luckyfrog1/hermes-kmemo/actions/workflows/ci.yml)
+
 A four-layer, proposal-gated **memory harness** for [Hermes Agent](https://hermes-agent.nousresearch.com), packaged as a drop-in `MemoryProvider` plugin.
 
 It replaces the built-in "inject everything, every turn, and let the agent write whatever it wants" memory model with something disciplined:
