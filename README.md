@@ -40,11 +40,13 @@ you run `hermes kmemo approve N` ->  proposal applied to entries (with provenanc
 
 ## Install
 
-1. Copy this directory to your Hermes plugins folder:
+1. Copy the `kmemo/` directory from this repo into your Hermes plugins folder, so it lands at:
 
    ```
    $HERMES_HOME/plugins/kmemo/
    ```
+
+   (The repo root holds only project metadata — `README`, `LICENSE`, `.gitignore`. The actual plugin is the `kmemo/` package, which is what Hermes loads.)
 
 2. Activate it in `$HERMES_HOME/config.yaml`:
 
@@ -113,13 +115,18 @@ Only rows with `decided` in (`meta` / `user` / `agent`) are written to entries; 
 ## Files
 
 ```
-__init__.py     MemoryProvider implementation + register(ctx) + tool schemas
-store.py        SQLite: entries (4 layers) + routes + review_queue
-cli.py          hermes kmemo review/approve/reject/list/routes/status/serve
-serve.py        local web review panel (stdlib http.server, embedded single page)
-serve_daemon.py detached panel launcher (env-driven, cross-platform)
-migrate.py      triage + seed from built-in MEMORY.md / USER.md
-plugin.yaml     plugin discovery metadata
+hermes-kmemo/
+├── README.md
+├── LICENSE
+├── .gitignore
+└── kmemo/              # the plugin package — copy this into $HERMES_HOME/plugins/
+    ├── __init__.py     # MemoryProvider implementation + register(ctx) + tool schemas
+    ├── plugin.yaml     # plugin discovery metadata
+    ├── store.py        # SQLite: entries (4 layers) + routes + review_queue
+    ├── cli.py          # hermes kmemo review/approve/reject/list/routes/status/serve
+    ├── serve.py        # local web review panel (stdlib http.server, embedded single page)
+    ├── serve_daemon.py # detached panel launcher (env-driven, cross-platform)
+    └── migrate.py      # triage + seed from built-in MEMORY.md / USER.md
 ```
 
 ## A note on CJK recall
